@@ -33,8 +33,6 @@ auth.json
 # Testing and quality tools
 /.phpunit.cache/
 .phpunit.result.cache
-/phpunit.xml
-/phpunit.xml.local
 /coverage/
 /reports/
 /test-results/
